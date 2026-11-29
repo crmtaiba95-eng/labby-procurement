@@ -1,0 +1,10 @@
+services:
+  labby-procurement:
+    build:
+      context: .
+      target: production
+    image: labby-procurement:latest
+    container_name: labby-procurement
+    ports:
+      - "8080:80"
+    restart: unless-stopped
